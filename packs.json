@@ -1,0 +1,64 @@
+{
+ "release": 20,
+ "app": 20,
+ "name": "0.18",
+ "news": [
+  "Снег, гроза, туман и времена года",
+  "Бой в любом доме города",
+  "Вылазка в одиночку с тихим отходом",
+  "Рация с голосами и финал кампании",
+  "Новое окно блокпоста"
+ ],
+ "apk": "https://github.com/nkartem/otryad-z",
+ "packs": {
+  "people": {
+   "size": 45910228,
+   "sha": "2206c1fca999e7318657b95f2e24c5a9ae01acf28a97ae4bc58160a7972c8881",
+   "br": 20524558,
+   "file": "people-2206c1fca999.br",
+   "src": "e0699d320141894e1fe7fd37b9e8cd97822d0f80e9178179513960042eee4eb3"
+  },
+  "base": {
+   "size": 35904772,
+   "sha": "45decdd4bbd20501c5c10e13f5ab3e022be0689d93d9431b68791d0b4a36a0f2",
+   "br": 16779276,
+   "file": "base-45decdd4bbd2.br",
+   "src": "4a8b58518146581f4533b12f7234785dd86cb877ab0bd5d2952d81fa7b76ad66"
+  },
+  "cars": {
+   "size": 35774420,
+   "sha": "0308e5e05a10685cbdeffc98fcf53af60fb1072d69ff58c6372be8f693ab0f4c",
+   "br": 19336545,
+   "file": "cars-0308e5e05a10.br",
+   "src": "dbe684d75f672401864a566f30a14ccf963babc84cbbafe3fa9f3832ad05e303"
+  },
+  "city": {
+   "size": 15384344,
+   "sha": "df16476c87fe5a1b0adba4de40e5c84942b993093b7f0bde6bf507f758fa98ea",
+   "br": 5531451,
+   "file": "city-df16476c87fe.br",
+   "src": "eba6db0a6e7c79e3a3c8fcccf7246fae60391072b1ecb7b11f8eb1c49a8344ef"
+  },
+  "sound": {
+   "size": 2800400,
+   "sha": "0aff99982a73b75551a475e3a9fc4e21b9e0e1d5c8f71fb7d8b37fb620017a46",
+   "br": 2477444,
+   "file": "sound-0aff99982a73.br",
+   "src": "8a3eeb1442a040a81f55091b3f65ed7ff18f81d27c2413c588f44f058143a38b"
+  },
+  "core": {
+   "size": 8468104,
+   "sha": "a1aa22a7256f08364ed8652bc318bec8824e0ebc7b2d0a64cdcbff65bfb31e6d",
+   "br": 5820668,
+   "file": "core-a1aa22a7256f.br",
+   "src": "fe2672bb1f9cb4d27a8e9e869fa004de1feffa0c3e0a4dc159c70346c5e60ef3"
+  },
+  "code": {
+   "size": 1238452,
+   "sha": "fcfa3a65d74f9928680fc7528a6183c44a0b5655b58645c265a12665944b5bdb",
+   "br": 1199243,
+   "file": "code-fcfa3a65d74f.br",
+   "src": "96731cc3c39736d4ce668557251597f72b85f5b1a4312f87409e06b13df63d49"
+  }
+ }
+}

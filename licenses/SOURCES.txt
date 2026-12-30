@@ -1,0 +1,37 @@
+Weapons, plate carrier, helmet: Sint 3D, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ (simplified, textures rebaked)
+Buildings, street props: Gazebo models (Nate Koenig, Cole Biesemeyer, Louise Poubel, Ian Chen), CC BY 3.0, https://creativecommons.org/licenses/by/3.0/ (textures resized, recoloured)
+Military vehicles, containers, light tower, ammo crate: Mint.gg, CC0 (simplified, textures rebaked)
+Barrels, crate, jerrycan, generator, pavement and concrete textures: Poly Haven, CC0
+Asphalt021, Ground037: ambientCG, CC0
+People and part of the animations: Microsoft Rocketbox, MIT (textures repainted)
+Zombie, melee and death animations: Quaternius Universal Animation Library 2, CC0 (retargeted)
+House textures (brick, plaster, tiles, wood): Poly Haven, CC0 (recoloured, resized)
+Gunshots and weapon handling sounds: Free Firearm Sound Library, Ben Jaszczak, CC0 (cut, mixed, resampled, tools/make_guns.py)
+All other sounds are synthesised for this project (tools/make_sfx.py)
+US military vehicles and aircraft (Sketchfab, all CC BY 4.0, https://creativecommons.org/licenses/by/4.0/; simplified, textures rebaked, some recoloured, tools/mil/):
+  UH-60M low poly: Yi Tsung Lee (WTigerTw); AH-64D: Muhamad Mirza Arrafi; CH-47: drcrazzie; Lowpoly AC-130, A-10, B1 Lancer: SIpriv (S1Priv);
+  F-16 jet: RickSlash; F-35: PetriParkkinen; Low Poly Abrams, M2 Bradley: Lasha-Georgy Bajadze (gsr19891); M35 Truck: ZeroFrost;
+  M113A1: Metehan (MenOfMena); HMMWV M998A1 soft top: 42manako; MQ-9 Reaper: Tyler V Howell (TVHowell);
+  C17 Globemaster III: AnirudhRao; MIM-104 Patriot: Muhamad Mirza Arrafi (nazidefenseforceofficial); Phalanx CIWS: Lemper_Studio
+  (rotors, weapons under wings and small parts were added in tools/mil/extra.py and ciws.py)
+Peaceful animations (sitting, talking, working): Microsoft Rocketbox, MIT (tools/add_life.gd)
+Rotor and jet sounds are synthesised for this project
+Small props at the gas station (tyres, cylinders, extinguisher, bags, crates, chairs, tables, tool cart and chest, compressor, covered car, barrier, etc.): Poly Haven, CC0 (simplified, textures merged, tools/gas/scan.py)
+Gas station equipment (pumps, canopy, price sign, vending machines, tanker, car wash and others): made for this project (tools/gas/make.py)
+Cars (Sketchfab, all CC BY 4.0, https://creativecommons.org/licenses/by/4.0/; simplified, textures rebaked, dirt added, tools/cars/make.py):
+  '88 American Sedan, 80s Generic police car, Old Chevy van, Duke '69, Negotiator '80, Fairheaven SW '84: Daniel Zhabotinsky;
+  van realistic abandoned (step van): mortalityrexotable; Abandoned Generic Sedan 1: Rashad Ibrahimli; Abandoned Car: Leandro Andrade;
+  Abandoned & junk Car: Plexus Game Assets; Abandoned Wrecked Bus: BytesCrafter; Generic Truck (cab only): Willy Decarpentrie (skudgee);
+  School Bus: Macaroni; Ambulance Car low poly: Jasmin Daniel; Just a truck (flatbed): Shonan; Ural 4320: Brout
+Building walls and facades (brick, plaster, concrete, metal, planks) for the city and raid houses: Poly Haven and ambientCG, CC0 (recoloured, packed into layers); windows and doors atlas is original work
+
+Added in 0.17:
+Excavator: RhymOne, https://sketchfab.com/3d-models/excavator-84cd8adb9d104010b10f3fa89e5f6a70, CC BY 4.0 (simplified, colours baked into vertices)
+Dog: Quaternius, CC0
+New ground, gravel, grass, bark and foliage textures: Poly Haven, CC0 (resized, recoloured)
+Music and dog sounds are synthesised for this project
+
+Added in 0.18:
+Radio voices: synthesised for this project with Piper voices ru_RU-denis-medium and ru_RU-dmitri-medium (dataset licence per their model cards: CC0), run through sherpa-onnx (Apache 2.0). No voice engine or model is shipped with the game, only the recordings
+Portraits: rendered from the game's own character models
+Snow, rain, seasons: original shaders of this project
