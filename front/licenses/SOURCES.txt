@@ -35,3 +35,7 @@ Added in 0.18:
 Radio voices: synthesised for this project with Piper voices ru_RU-denis-medium and ru_RU-dmitri-medium (dataset licence per their model cards: CC0), run through sherpa-onnx (Apache 2.0). No voice engine or model is shipped with the game, only the recordings
 Portraits: rendered from the game's own character models
 Snow, rain, seasons: original shaders of this project
+
+Added in Front Line 0.12:
+Suzuki Quadzilla 500 ATV: moto man 135 (Sketchfab), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ (simplified, recoloured, wheels, racks and bags are original work, tools/atv.py, tools/build_atv.gd)
+Sniper ghillie suits and open windows: original work of this project
