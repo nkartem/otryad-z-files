@@ -1,0 +1,65 @@
+{
+ "release": 12,
+ "app": 12,
+ "name": "0.11",
+ "news": [
+  "Самолёт-радар, санитарный, десантный и лёгкий ударный вертолёты",
+  "Снабжение колоннами, опыт групп и командиры",
+  "День, ночь и погода",
+  "Раненые, медики и эвакуация",
+  "Снайперские пары со своей веткой исследований",
+  "Радиусы стрельбы и приказ «Обстрел»"
+ ],
+ "apk": "https://github.com/nkartem/otryad-z/raw/main/liniya-fronta-0.11.apk",
+ "packs": {
+  "people": {
+   "size": 40636860,
+   "sha": "c7ddecdc6e43c5b3c71f1fa5ff166990d0318182a4fbedbcca70fe490ace859b",
+   "br": 6474083,
+   "file": "people-c7ddecdc6e43.br",
+   "src": "966bb871132e91f9da71dfee32589088e71828f304930c5bbdc3bd4339e4888c"
+  },
+  "base": {
+   "size": 21296140,
+   "sha": "adbd67e0ec88cc5b59aefc7b65f356f3e49aaf41021615f8133c11b9978806b1",
+   "br": 10836380,
+   "file": "base-adbd67e0ec88.br",
+   "src": "99d0426e83ea1f617787869b97dfb331867f1eac598c116215899cdff79bc3b1"
+  },
+  "cars": {
+   "size": 28743584,
+   "sha": "848e86acfafe5b63cca4a6cf07081fbaf2ad35a59e4ba51d8e52b4985f60a3ad",
+   "br": 15142226,
+   "file": "cars-848e86acfafe.br",
+   "src": "76908683006cf5ef04e8a40928041cebeccb0ad77c76178369e87865bfdcc685"
+  },
+  "city": {
+   "size": 15392680,
+   "sha": "19c6396c77b19e07daa6081a2f860b00ff6083379027fa462d997f0ad9bc716b",
+   "br": 5532313,
+   "file": "city-19c6396c77b1.br",
+   "src": "e8abf7aa0139664fc1c3bdc925ae6098c74fd78885ea50897fe47288a336f146"
+  },
+  "sound": {
+   "size": 3375576,
+   "sha": "ccedc7285495e274b642d5696c2368258f6acdf9ba9707d15cab76b28a4f5a7d",
+   "br": 2820481,
+   "file": "sound-ccedc7285495.br",
+   "src": "d0571b1ef913f850e77590e2bb4a8188e9a2cd04d664875a591dc26c85ddeb22"
+  },
+  "core": {
+   "size": 28614576,
+   "sha": "01c13a257875493e8646f4beb12947667c90922be1fe202c8e293a83895cfc9b",
+   "br": 10049830,
+   "file": "core-01c13a257875.br",
+   "src": "928f220291b2211a894a44ceb3bcb94386b868c1f9fbaa9a55cca1db37dbd708"
+  },
+  "code": {
+   "size": 1974428,
+   "sha": "930a26407b1407023dff29cbc7d4ebbeb4fa771fdbc688282570ab91d982c5d5",
+   "br": 1891397,
+   "file": "code-930a26407b14.br",
+   "src": "c7fb1398ea2b99a96a2e4a97223a75d33b84294129f73576e7b6d6df40844005"
+  }
+ }
+}
