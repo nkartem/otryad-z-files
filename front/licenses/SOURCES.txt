@@ -39,3 +39,10 @@ Snow, rain, seasons: original shaders of this project
 Added in Front Line 0.12:
 Suzuki Quadzilla 500 ATV: moto man 135 (Sketchfab), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ (simplified, recoloured, wheels, racks and bags are original work, tools/atv.py, tools/build_atv.gd)
 Sniper ghillie suits and open windows: original work of this project
+
+Added in Front Line 0.13:
+Stryker: cenobyte (Sketchfab), https://sketchfab.com/3d-models/b0c559a02c1842b0976a241c9a998360, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ (simplified, recoloured)
+M978 HEMTT tanker: 42manako (Sketchfab), https://sketchfab.com/3d-models/d1a986c5d7f34d9eb027e612502c4874, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ (simplified, recoloured)
+Light 4x4 with machine gun, two armoured trucks: Mint.gg 3D combat pack, CC0 (simplified, recoloured)
+Excavator at a strongpoint under construction: RhymOne, see above
+Strongpoint walls, towers, antennas, mines, hedgehogs, pontoon bridge: original work of this project

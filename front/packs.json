@@ -1,29 +1,31 @@
 {
- "release": 13,
+ "release": 14,
  "app": 12,
- "name": "0.12",
+ "name": "0.13",
  "news": [
-  "Снайперская пара на квадроцикле и в маскхалатах",
-  "Круги у всей авиации: где кружит, что видит, куда стреляет",
-  "Дроны FPV промахиваются, подбивают и сжигают",
-  "Солдаты стреляют из окон",
-  "Снайперы больше не возвращаются по маршруту"
+  "опорный пункт растёт: проволока, вал, вышка, РЭБ, бункер",
+  "топливо и снаряды у тяжёлой техники, бензовоз и машина снабжения",
+  "сапёры: мины, ежи, мосты",
+  "миномётный обстрел",
+  "операции групп",
+  "пленные и трофеи",
+  "джип, бронеавтомобиль, БТР"
  ],
- "apk": "https://github.com/nkartem/otryad-z/raw/main/liniya-fronta-0.12.apk",
+ "apk": "https://github.com/nkartem/otryad-z/raw/main/liniya-fronta-0.13.apk",
  "packs": {
   "people": {
-   "size": 43169308,
-   "sha": "a7c2d4637591d71a1fafeaae04de91fce7f56d6b659c9e631891255472efed8c",
-   "br": 8135112,
-   "file": "people-a7c2d4637591.br",
-   "src": "fdb5e24cd9458806f134baf2de060dc107ab9ee7617a25525f2f2cae45cf76c8"
+   "size": 53144420,
+   "sha": "7e49ed3cbbfedf7c0201744ffec00a0cdc6eab1086d06a0f2469dd747594cac2",
+   "br": 9556367,
+   "file": "people-7e49ed3cbbfe.br",
+   "src": "2e801eb9082728fd7f2fffd0d29cab6de2b6188e3b764abe4e935b4eefe42251"
   },
   "base": {
-   "size": 21646692,
-   "sha": "e752a125cc4eb5ba366ed5dfad612eba518a59fee200d05b9092957d5fe80af1",
-   "br": 11023094,
-   "file": "base-e752a125cc4e.br",
-   "src": "d18f30c1696612224a69b4554835c1b568a5c4e947979aae76a53a88167f92b7"
+   "size": 26819320,
+   "sha": "2f9d18100be981f28948c40807f18e24e6a4998ab81cfbbf9b977b4e80e5c48d",
+   "br": 13571450,
+   "file": "base-2f9d18100be9.br",
+   "src": "55c94c238d175799e33c677f44c704ad57418185ab3bb3fbfc90671f9993208c"
   },
   "cars": {
    "size": 28743584,
@@ -47,18 +49,18 @@
    "src": "d0571b1ef913f850e77590e2bb4a8188e9a2cd04d664875a591dc26c85ddeb22"
   },
   "core": {
-   "size": 30459688,
-   "sha": "76b2951734d8ab96713275c247d605bb82f51108fa6a0f7eb25a1ad9f3e4390a",
-   "br": 10512139,
-   "file": "core-76b2951734d8.br",
-   "src": "2c6c8848f933d37c068cd33f0b4940840bca0f25252f54019f51ec1ab658c375"
+   "size": 35942020,
+   "sha": "ec3f5f2b3c4ff6fd090406c8bf3bca4f139ed55e06615b600e7ba45cc997fb24",
+   "br": 12511733,
+   "file": "core-ec3f5f2b3c4f.br",
+   "src": "8034b7f366f5b1686f8efd70d5aed4a711b417d3929fef85c7014d5ed85f5aac"
   },
   "code": {
-   "size": 1996628,
-   "sha": "f46b7ab5115eaf67cce9ffd70120a25e4d8e44655103cc23f34a07cc30889953",
-   "br": 1913703,
-   "file": "code-f46b7ab5115e.br",
-   "src": "b6ce154cda2001d592512ad60f42a57beca67f995c42f7dfbfcda154fd6bd504"
+   "size": 2108524,
+   "sha": "d6e29d0cce78255bd64fcecfd060f8ac9ae16b9a7601a5e17ec6108e462749f8",
+   "br": 2020513,
+   "file": "code-d6e29d0cce78.br",
+   "src": "6cabddb520858ef68483aa3b52ed438c076eae8a00582d52ff9e1e617dbb1d03"
   }
  }
 }
