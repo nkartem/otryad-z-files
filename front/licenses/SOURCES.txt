@@ -46,3 +46,5 @@ M978 HEMTT tanker: 42manako (Sketchfab), https://sketchfab.com/3d-models/d1a986c
 Light 4x4 with machine gun, two armoured trucks: Mint.gg 3D combat pack, CC0 (simplified, recoloured)
 Excavator at a strongpoint under construction: RhymOne, see above
 Strongpoint walls, towers, antennas, mines, hedgehogs, pontoon bridge: original work of this project
+Heavy machine gun, autocannon, tank gun, rocket launches, blasts and collapse sounds (sfx/h): built for this project from Free Firearm Sound Library by Ben Jaszczak (CC0) and rubberduck's OpenGameArt packs "25 CC0 bang / firework SFX" and "75 CC0 breaking / falling / hit SFX" (CC0), tools/make_heavy.py
+M142 HIMARS, Pershing II, Patriot, Smerch, S-400, Iskander, Pantsir models and the missile pictures: made for this project

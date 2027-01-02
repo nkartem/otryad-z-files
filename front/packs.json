@@ -1,31 +1,31 @@
 {
- "release": 14,
+ "release": 15,
  "app": 12,
- "name": "0.13",
+ "name": "0.14",
  "news": [
-  "опорный пункт растёт: проволока, вал, вышка, РЭБ, бункер",
-  "топливо и снаряды у тяжёлой техники, бензовоз и машина снабжения",
-  "сапёры: мины, ежи, мосты",
-  "миномётный обстрел",
-  "операции групп",
-  "пленные и трофеи",
-  "джип, бронеавтомобиль, БТР"
+  "M142 HIMARS и баллистические ракеты с четырьмя зарядами, С-400, «Искандер» и «Панцирь-С» у севера",
+  "настоящие звуки стрельбы и рация с помехами",
+  "своя форма у каждого солдата, штурмовики и огнемётчики",
+  "высадка по рампе",
+  "подписи над бойцами",
+  "окопы и расчёты в опорных пунктах",
+  "взрывы, воронки, воздушная тревога"
  ],
- "apk": "https://github.com/nkartem/otryad-z/raw/main/liniya-fronta-0.13.apk",
+ "apk": "https://github.com/nkartem/otryad-z/raw/main/liniya-fronta-0.14.apk",
  "packs": {
   "people": {
-   "size": 53144420,
-   "sha": "7e49ed3cbbfedf7c0201744ffec00a0cdc6eab1086d06a0f2469dd747594cac2",
-   "br": 9556367,
-   "file": "people-7e49ed3cbbfe.br",
-   "src": "2e801eb9082728fd7f2fffd0d29cab6de2b6188e3b764abe4e935b4eefe42251"
+   "size": 68253000,
+   "sha": "c393872762ed0d14eea88bc5d8036c9a919934bf79b27da4b2966a988a9b33da",
+   "br": 10618891,
+   "file": "people-c393872762ed.br",
+   "src": "2f94887206275b1aae5d0c17d0a671f742d97d5632872caf0d69dfa5e11e32af"
   },
   "base": {
-   "size": 26819320,
-   "sha": "2f9d18100be981f28948c40807f18e24e6a4998ab81cfbbf9b977b4e80e5c48d",
-   "br": 13571450,
-   "file": "base-2f9d18100be9.br",
-   "src": "55c94c238d175799e33c677f44c704ad57418185ab3bb3fbfc90671f9993208c"
+   "size": 31716240,
+   "sha": "2242421900bbb4d7c75b5a780ca81ed5790780a95a07858a60cb3906e26d8588",
+   "br": 15665924,
+   "file": "base-2242421900bb.br",
+   "src": "e38f8e30f4c330ec064ba061d199f4e78422231f07e2c94db29040c770dde1c5"
   },
   "cars": {
    "size": 28743584,
@@ -42,25 +42,25 @@
    "src": "e8abf7aa0139664fc1c3bdc925ae6098c74fd78885ea50897fe47288a336f146"
   },
   "sound": {
-   "size": 3375576,
-   "sha": "ccedc7285495e274b642d5696c2368258f6acdf9ba9707d15cab76b28a4f5a7d",
-   "br": 2820481,
-   "file": "sound-ccedc7285495.br",
-   "src": "d0571b1ef913f850e77590e2bb4a8188e9a2cd04d664875a591dc26c85ddeb22"
+   "size": 4281136,
+   "sha": "4e8ab03a899dae78b7738df891115ca648f585f9ed0f5ca61ce129eae73f84a3",
+   "br": 3532179,
+   "file": "sound-4e8ab03a899d.br",
+   "src": "bcbafbe204a9d413b17d78b5ffeb7dc655271b183d4d8bc597150052a7acfb0c"
   },
   "core": {
-   "size": 35942020,
-   "sha": "ec3f5f2b3c4ff6fd090406c8bf3bca4f139ed55e06615b600e7ba45cc997fb24",
-   "br": 12511733,
-   "file": "core-ec3f5f2b3c4f.br",
-   "src": "8034b7f366f5b1686f8efd70d5aed4a711b417d3929fef85c7014d5ed85f5aac"
+   "size": 44112864,
+   "sha": "beda02ba0b1e360fff2f5f4529b76e3b650804997bed2e7542c83c86ab1dc4c6",
+   "br": 14129838,
+   "file": "core-beda02ba0b1e.br",
+   "src": "eba07678d3013f61c5fcf46e980070ef4424d1e8bd1a15bb92425661a4e7693c"
   },
   "code": {
-   "size": 2108524,
-   "sha": "d6e29d0cce78255bd64fcecfd060f8ac9ae16b9a7601a5e17ec6108e462749f8",
-   "br": 2020513,
-   "file": "code-d6e29d0cce78.br",
-   "src": "6cabddb520858ef68483aa3b52ed438c076eae8a00582d52ff9e1e617dbb1d03"
+   "size": 2192952,
+   "sha": "4bb8d52d8dc4631519998a097e7ab6de4bae256356db346c8dac5d060a168ee1",
+   "br": 2100259,
+   "file": "code-4bb8d52d8dc4.br",
+   "src": "e524cd7034c9ba78f844dfe546ada95e3565b03a098fdc6fbefecce2743dcb9f"
   }
  }
 }
