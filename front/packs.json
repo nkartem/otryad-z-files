@@ -1,19 +1,19 @@
 {
- "release": 16,
+ "release": 17,
  "app": 12,
- "name": "0.14.1",
+ "name": "0.15",
  "news": [
-  "новый грузовик, С-400 два на два",
-  "лица, рюкзаки и движения солдат"
+  "Легче на лёгком уровне, связь теперь важна в бою",
+  "Ретранслятор, связист, радиостанции на технике"
  ],
- "apk": "https://github.com/nkartem/otryad-z/raw/main/liniya-fronta-0.14.1.apk",
+ "apk": "https://github.com/nkartem/otryad-z/raw/main/liniya-fronta-0.15.apk",
  "packs": {
   "people": {
-   "size": 85899688,
-   "sha": "3772d8c79d81816329ff476bf819191d07e5df7f0cd75601ad2340dd83558f36",
-   "br": 11359232,
-   "file": "people-3772d8c79d81.br",
-   "src": "6b877470735f7a4f1c8f4f6e2eba25bc96133f5a27af2d716f7eed2c7c95fa89"
+   "size": 90579888,
+   "sha": "af02b643b99e31efbe033ed415ca367afe3d4a36d36f0fac8d369cdf4ae85e72",
+   "br": 11575507,
+   "file": "people-af02b643b99e.br",
+   "src": "72e67cc9c6348c8e592c3f72cb3eaf4c0ecb295bc4300acfa9ffa980436ef03f"
   },
   "base": {
    "size": 31740752,
@@ -44,18 +44,18 @@
    "src": "bcbafbe204a9d413b17d78b5ffeb7dc655271b183d4d8bc597150052a7acfb0c"
   },
   "core": {
-   "size": 45376064,
-   "sha": "4e22f03ce422535e943bbda0fb47e131311a86d5be3ba910428b617a94d89759",
-   "br": 14281126,
-   "file": "core-4e22f03ce422.br",
-   "src": "d87e037af6e9bec3bca28060616bd4b22bd159d3920e1ab8968edeef1446e0eb"
+   "size": 45922552,
+   "sha": "3d76bb6bb3c9b49784da700f8b02bc601ac8a23be62a43b37579687c12a9e45e",
+   "br": 14459642,
+   "file": "core-3d76bb6bb3c9.br",
+   "src": "c887d2a6135cd44fad507c4043b5d1c64de857d9fbe707c59db2748a08112b8f"
   },
   "code": {
-   "size": 2196888,
-   "sha": "6c09e9a87afb9ceb0b3be5f2130011ea66db33e2b1dd849e6a81d0e5713453a7",
-   "br": 2103730,
-   "file": "code-6c09e9a87afb.br",
-   "src": "e02e359295125890f3edfda2c29b402dcfd097bab1af88b2cb712afa52f5d713"
+   "size": 2215764,
+   "sha": "118588ac2e12328b047608443f9187ed1c36a90d8305418830239a432759268e",
+   "br": 2121800,
+   "file": "code-118588ac2e12.br",
+   "src": "f43d11acea42050ab065e811be466f0ed0505c7800ad789c8b2c032037de6d35"
   }
  }
 }
